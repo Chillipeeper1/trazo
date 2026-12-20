@@ -1,4 +1,4 @@
-# Trazo
+# Trazo - Juntos por los artistas
 
 > Nombre temporal del proyecto.
 
