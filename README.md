@@ -80,7 +80,7 @@ Cosas que el equipo debe decidir temprano:
 
 ## Estado del proyecto
 
-🚧 **En etapa de ideación y planeación.** Todavía no hay una versión usable.
+**En etapa de ideación y planeación.** Todavía no hay una versión usable.
 
 ## Hoja de ruta general
 
